@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+# TODO E17-1: 拆分后的配置文件需要被主配置引入才会生效。
+# 在这里补充：
+# spring:
+#   config:
+#     import:
+#       - application-config.yml
+#       - application-datasource.yml
+#       - application-oss.yml
+#       - application-security.yml
+#       - application-session.yml

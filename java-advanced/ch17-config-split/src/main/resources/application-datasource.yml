@@ -1,0 +1,4 @@
+biz:
+  datasource:
+    url: jdbc:h2:mem:ch17
+    username: sa

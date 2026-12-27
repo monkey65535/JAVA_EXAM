@@ -1,0 +1,10 @@
+app:
+  id: app-001
+  mode: DEBUG
+  env: DEV
+  version: 1.2.3
+  super-admin-role: ADMIN
+  local-file-directory: /data/upload
+sms:
+  sign-name: 学习练习
+  template-code: SMS_001

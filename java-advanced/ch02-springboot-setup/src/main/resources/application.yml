@@ -1,0 +1,4 @@
+# TODO E02-4: 配置服务器端口 server.port = 8080
+# 参考文档：
+# server:
+#   port: 8080

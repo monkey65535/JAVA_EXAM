@@ -1,0 +1,3 @@
+biz:
+  security:
+    token-expire: 7200

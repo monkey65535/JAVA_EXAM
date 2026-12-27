@@ -1,0 +1,4 @@
+biz:
+  oss:
+    endpoint: https://oss.example.com
+    bucket: study-bucket

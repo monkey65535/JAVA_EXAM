@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>3.5.16</version>
+    <relativePath/>
+  </parent>
+
+  <groupId>com.practice.adv</groupId>
+  <artifactId>java-advanced</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <name>java-advanced</name>
+  <description>Java进阶学习笔记（Spring Boot 3）配套练习工程</description>
+
+  <modules>
+    <module>ch02-springboot-setup</module>
+    <module>ch03-thymeleaf-annotation-rest</module>
+    <module>ch04-ioc-di</module>
+    <module>ch05-bean-factory</module>
+    <module>ch06-knife4j-bean</module>
+    <module>ch07-api-response</module>
+    <module>ch08-business-exception</module>
+    <module>ch09-global-exception</module>
+    <module>ch10-aop</module>
+    <module>ch11-filter</module>
+    <module>ch12-interceptor</module>
+    <module>ch13-filter-interceptor-aop</module>
+    <module>ch14-async</module>
+    <module>ch15-transaction</module>
+    <module>ch16-event</module>
+    <module>ch17-config-split</module>
+    <module>ch18-config-properties</module>
+    <module>ch19-cglib-proxy</module>
+    <module>ch20-bean-enhance</module>
+    <module>ch21-logging</module>
+    <module>ch22-mybatis-plus</module>
+  </modules>
+
+  <properties>
+    <java.version>17</java.version>
+    <maven.compiler.release>17</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    <knife4j.version>4.5.0</knife4j.version>
+    <springdoc.version>2.8.13</springdoc.version>
+    <mybatis-plus.version>3.5.14</mybatis-plus.version>
+    <fastjson.version>1.2.83</fastjson.version>
+    <swagger-annotations.version>2.2.56</swagger-annotations.version>
+  </properties>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <configuration>
+          <argLine>-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8</argLine>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

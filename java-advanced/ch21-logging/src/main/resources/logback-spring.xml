@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <!-- TODO E21-1: 用 <springProperty> 从 Spring 配置读取日志级别与输出器（scope="context"）：
+       name="logbackLevel"    source="logging.root.level"
+       name="logbackAppender" source="logging.appender" -->
+
+  <!-- TODO E21-2: 配置控制台输出器：
+       <appender name="development" class="ch.qos.logback.core.ConsoleAppender">
+         encoder 的 pattern 为 %d %p (%file:%line\)- %m%n，charset 为 UTF-8
+       </appender> -->
+
+  <!-- TODO E21-3: 配置按日期滚动的文件输出器：
+       <appender name="production" class="ch.qos.logback.core.rolling.RollingFileAppender">
+         <File>log/webapp.log</File>
+         <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+           <fileNamePattern>log/webapp-%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+           <maxHistory>30</maxHistory>
+           <maxFileSize>20MB</maxFileSize>
+         </rollingPolicy>
+         encoder 与 development 的 pattern / charset 相同
+       </appender> -->
+
+  <!-- TODO E21-4: 配置 root：
+       <root level="${logbackLevel}">
+         <appender-ref ref="${logbackAppender}" />
+       </root> -->
+</configuration>
